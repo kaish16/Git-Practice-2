@@ -12,6 +12,9 @@ class LoginTest {
         check("Spaces in username",
               Login.validateLogin("   ", "java12345"), false);
 
+        check("Exactly 8 character password",
+              Login.validateLogin("kaish", "java1234"), true);
+
         check("Short password",
               Login.validateLogin("kaish", "java12"), false);
 
